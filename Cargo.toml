@@ -1,0 +1,16 @@
+[package]
+name = "lumenbind"
+version = "0.1.0"
+edition = "2024"
+description = "Low-latency DDC/CI brightness daemon for the Alienware AW3225QF"
+license = "MIT"
+
+[dependencies]
+i2cdev = "0.6.2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
